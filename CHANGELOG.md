@@ -1,3 +1,10 @@
-### Maintenance Update
+# Changelog
 
-- **Use** fully semantic versioning.
+## 1.1.6
+
+- Updated to Minecraft 26.2 and Java 25
+- Added Fabric and NeoForge support through a shared Architectury codebase
+
+## 1.1.5
+
+- Adopted semantic versioning

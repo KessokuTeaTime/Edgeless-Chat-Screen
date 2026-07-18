@@ -2,9 +2,8 @@
   "schemaVersion": 1,
   "id": "edgelesschatscreen",
   "version": "${version}",
-
-  "name": "${display.name.get()}",
-  "description": "Why not having an edgeless chat screen?",
+  "name": "${displayName}",
+  "description": "Extends the chat input background to the screen edges.",
   "authors": [
     "Kessoku Tea Time",
     "KrLite"
@@ -14,24 +13,15 @@
     "sources": "https://github.com/KessokuTeaTime/Edgeless-Chat-Screen",
     "issues": "https://github.com/KessokuTeaTime/Edgeless-Chat-Screen/issues"
   },
-
-  "license": "GPL-3.0",
+  "license": "GPL-3.0-only",
   "icon": "assets/edgelesschatscreen/icon.png",
-
   "environment": "client",
-  "entrypoints": {
-    "client": [
-      "band.kessokuteatime.edgelesschatscreen.EdgelessChatScreen"
-    ]
-  },
   "mixins": [
     "edgelesschatscreen.mixins.json"
   ],
-
   "depends": {
-    "fabricloader": "*",
-    "minecraft": "1.21.x"
-  },
-  "suggests": {
+    "fabricloader": ">=${fabricLoaderVersion}",
+    "minecraft": "${fabricMinecraftVersionRange}",
+    "java": ">=${javaVersion}"
   }
 }

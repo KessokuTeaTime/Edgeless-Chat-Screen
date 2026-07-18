@@ -1,0 +1,33 @@
+modLoader = "javafml"
+loaderVersion = "${javaFmlVersionRange}"
+license = "GPL-3.0-only"
+issueTrackerURL = "https://github.com/KessokuTeaTime/Edgeless-Chat-Screen/issues"
+
+[[mods]]
+modId = "edgelesschatscreen"
+version = "${version}"
+displayName = "${displayName}"
+displayURL = "https://modrinth.com/mod/edgeless-chat-screen"
+logoFile = "assets/edgelesschatscreen/icon.png"
+authors = "Kessoku Tea Time, KrLite"
+description = "Extends the chat input background to the screen edges."
+
+[features.edgelesschatscreen]
+javaVersion = "[${javaVersion},)"
+
+[[dependencies.edgelesschatscreen]]
+modId = "neoforge"
+type = "required"
+versionRange = "${neoforgeVersionRange}"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.edgelesschatscreen]]
+modId = "minecraft"
+type = "required"
+versionRange = "${neoforgeMinecraftVersionRange}"
+ordering = "NONE"
+side = "CLIENT"
+
+[[mixins]]
+config = "edgelesschatscreen.mixins.json"
