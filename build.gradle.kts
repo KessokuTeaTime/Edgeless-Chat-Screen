@@ -45,6 +45,10 @@ subprojects {
 	}
 
 	repositories {
+		exclusiveContent {
+			forRepository { maven("https://maven.fabricmc.net/") }
+			filter { includeModule("net.fabricmc", "fabric-loader") }
+		}
 		mavenCentral()
 	}
 
