@@ -2,9 +2,9 @@
 
 # Edgeless Chat Screen
 
-An extremely simple client-side mod that extends the chat input background to the screen edges.
+Extends the chat input background to the left, right, and bottom edges of the screen.
 
-Supports Minecraft 26.1 through 26.1.2 on Fabric and NeoForge. No Fabric API or Architectury API runtime dependency is required.
+Supports Minecraft 26.1 through 26.1.2 on Fabric and 26.1.2 on NeoForge. Requires Java 25. No Fabric API or Architectury API runtime dependency is required.
 
 ![Contrast](https://github.com/KessokuTeaTime/Edgeless-Chat-Screen/blob/artwork/content/contrast.png)
 
